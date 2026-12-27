@@ -1,0 +1,11 @@
+.menuContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  text-align: center;
+}
+.menuContent img {
+  width: 300px;
+}

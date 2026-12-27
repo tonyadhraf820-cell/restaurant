@@ -1,0 +1,19 @@
+.homeContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.homeContent .mainText {
+  max-width: 400px;
+}
+.homeContent img {
+  max-width: 400px;
+}
+.homeContent h1 {
+  font-size: 60px;
+}
